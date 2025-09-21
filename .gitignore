@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+venv/
+.DS_Store
+.ipynb_checkpoints/
+samples/
+*.mov
+*.mp4
+*.m4v
+*.wav
+*.aac
+*.mp3
+*.srt
+*.vtt
